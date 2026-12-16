@@ -1,10 +1,18 @@
-<form id="form-citta">
-<laber for = "citta"> Citta </laber>
-<input type="text" id="citta" placeholder="Es. brescia" required>
-<button type="submit"> Cerca </button>
- 
- 
-</form>
- 
-<p id="risultato" ></p>
-<script type="module" scr="/src/main.js"> </script>
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>fetch-callback-async-await</title>
+  </head>
+  <body>
+    <form id="form-citta">
+      <label for="citta">Città:</label>
+      <input type="text" id="citta" name="citta" placeholder="Es. Brescia" required />
+      <button type="submit">Cerca</button>
+    </form>
+    <p id="risultato"></p>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
